@@ -1,5 +1,5 @@
 
-#print Sum of no from 1 to 10
+#print Sum of no from 1 to 21
 
 
 total = 0

@@ -7,3 +7,4 @@
 
 for j in range (10,25,2):
     print(j)
+

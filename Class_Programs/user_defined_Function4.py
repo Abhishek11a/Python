@@ -1,4 +1,4 @@
-"""
+
 def main():
     Value1=int(input("enter the first no:"))
     Value2=int(input("enter the first no:"))
@@ -12,11 +12,4 @@ main()
 
 print("end of application")
 
-"""
 
-def main():
-
-
-
-
-main()

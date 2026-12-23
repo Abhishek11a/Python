@@ -1,5 +1,5 @@
 """
-Write A program Which Accepts one Number And Prints Square of that Number
+Write A program Which Accepts one Number And Prints Cube of that Number
 
 """
 def Cube(No):

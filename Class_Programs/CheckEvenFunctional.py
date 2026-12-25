@@ -2,7 +2,6 @@ ChecKEven = lambda No : (No % 2 == 0)
         
     
 
-
 Result = ChecKEven(11)
 
 if(Result == True):

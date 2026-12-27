@@ -1,5 +1,5 @@
 """
-Write a lambda Function which accepts onre Number and returns Square of that No
+Write a lambda Function which accepts one Number and returns Square of that No
 """
 Square =lambda No:(No*No)
 

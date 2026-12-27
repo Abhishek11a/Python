@@ -1,3 +1,5 @@
+#Serial Programming
+
 import time
 
 def SumEven(No):
@@ -22,7 +24,7 @@ def main():
     SumOdd(900000000)
     end_time = time.perf_counter()
 
-    print(f"Time required : {end_time-start_time:.4f}")
+    print(f"Time required : {end_time-start_time:.4f}")  #.4f is used to take after decimal take 4 digit only
 
 if __name__ == "__main__":
     main()

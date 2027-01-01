@@ -1,5 +1,8 @@
 """
 Write a Program which accept N numbers From User and Store it into List.Return Maximum Number From that list
+Input :Number of Elements: 4
+Input Elements : 13 5 45 7
+Output : 5
 """
 
 

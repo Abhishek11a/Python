@@ -1,8 +1,7 @@
 """
 write a program which accept N numbers from user and Store it into List .Accept onre another Number From User and Return Frequency of that Number From List
-
+Input Elements : 13  5  45  7  4 56  5  34  2  5 65
 """
-
 
 def Frequency(Data,Search):
     Frequency =0

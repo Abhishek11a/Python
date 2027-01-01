@@ -1,5 +1,7 @@
 """
 Write a Program which accept N numbers From User and Store it into List.Return Maximum Number From that list
+Input Elements: 13  5  45  7  4  56  34
+Output :56
 """
 
 def CheckMaximum(Data):
